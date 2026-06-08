@@ -1,0 +1,683 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cayleb's Portfolio</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+   tailwind.config = {
+    theme: {
+     extend: {
+      colors: {
+       'neon-pink': '#ff007f',
+       'neon-cyan': '#00f0ff',
+       'neon-yellow': '#ffea00',
+      },
+      fontFamily: {
+       sans: ["Space Grotesk", "sans-serif"],
+       bebas: ["Bebas Neue", "sans-serif"],
+       mono: ["Share Tech Mono", "monospace"],
+      }
+     }
+    }
+   }
+  </script>
+ </head>
+ <body class="scanlines selection:bg-[#ff007f] selection:text-white min-h-screen checkered-red transition-all duration-500">
+  
+  <!-- Pop Art Halftone Overlay -->
+  <div class="fixed inset-0 halftone-overlay pointer-events-none z-10 opacity-30"></div>
+
+  <!-- Main Interactive Portal Wrapper -->
+  <div class="min-h-screen relative flex flex-col justify-between z-20">
+   
+   <!-- HEADER SEMI-TRANSPARENT PLATE -->
+   <header class="relative w-full py-6 px-6 md:px-12 border-b-4 border-black bg-black/60 backdrop-blur-sm z-40">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
+     <div class="flex items-center gap-4">
+      <div class="w-12 bg-neon-pink text-white border-2 border-black flex items-center justify-center transform rotate-6 hover:rotate-12 transition-all shadow-md">
+       <svg class="w-6 h-6 fill-white text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+       </svg>
+      </div>
+      <div>
+       <h1 class="heading-font text-3xl tracking-widest text-white leading-none">
+        CAYLEB'S PORTFOLIO
+       </h1>
+      </div>
+     </div>
+    </div>
+   </header>
+
+   <!-- PORTFOLIO CONTENT WRAPPER -->
+   <main class="max-w-7xl mx-auto w-full px-6 md:px-12 py-10 flex-grow flex flex-col md:flex-row gap-10 items-start">
+    
+    <!-- VERTICAL TABBED NAVIGATION PANEL -->
+    <div class="w-[280px] min-w-[280px] max-w-[280px] mx-auto md:mx-0 flex-shrink-0 flex flex-col gap-5 md:sticky md:top-8">
+     <nav class="flex flex-col items-center md:items-start gap-y-7 w-full py-2">
+      
+      <!-- River Irk (Tilt Right) -->
+      <button id="tab-irk" class="sketch-button tilt-right active">
+       <span class="btn-text">River Irk</span>
+      </button>
+
+      <!-- Final Major Project - FMP (Tilt Far Left) -->
+      <button id="tab-fmp" class="sketch-button tilt-far-left">
+       <span class="btn-text">FMP Work</span>
+      </button>
+
+      <!-- L1 IT Website (Tilt Slight Left/Right) -->
+      <button id="tab-l1" class="sketch-button tilt-left">
+       <span class="btn-text">L1 IT Website</span>
+      </button>
+
+      <!-- Personal work (Tilt Slight) -->
+      <button id="tab-non-college" class="sketch-button tilt-slight">
+       <span class="btn-text">Personal Work</span>
+      </button>
+
+     </nav>
+    </div>
+
+    <!-- PRESENTING PORT SECTION -->
+    <div class="w-full md:flex-grow md:flex-1 flex flex-col justify-center min-h-[350px]">
+     
+     <!-- SECTION 1: RIVER IRK -->
+     <div id="sec-irk" class="space-y-6 tab-section transition-opacity duration-300">
+      <div class="bg-black/85 border-4 border-black p-6 rounded shadow-[6px_6px_0_#000] flex justify-between items-end backdrop-blur-sm relative overflow-hidden">
+       <div>
+        <h3 class="heading-font text-4xl sm:text-5xl text-white tracking-widest">RIVER IRK SPIRIT</h3>
+       </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+       <div class="lg:col-span-7">
+        <div class="dangan-panel p-6 sm:p-8 space-y-6">
+         <div>
+          <h4 class="heading-font text-2xl text-neon-pink mb-3 tracking-wide">
+           ABOUT THIS SECTION
+          </h4>
+          <p class="text-zinc-300 text-sm leading-relaxed font-bold mb-4">
+           In this section of the River Irk, I had to create a spirit of the river irk so I chose a spirit of when the Cotton and Slavery was happening in Manchester, so I chose to create a spirit of a guy named Khaizur, where he was a Silk Trader back in 1860's.
+          </p>
+         </div>
+
+         <div class="border-t border-white/10 pt-6 space-y-4">
+          <h5 class="heading-font text-lg text-white tracking-wide uppercase font-black text-neon-yellow">
+           Symbolism breakdown
+          </h5>
+          
+          <div class="space-y-4 text-xs text-zinc-300">
+           <div class="border-l-4 border-neon-pink pl-3 py-1">
+            <h6 class="font-bold text-white text-sm mb-1">Color Symbolism (Dark/Black Indigo Fabric)</h6>
+            <p class="text-zinc-400 leading-relaxed font-bold">
+             Represents the actual, notorious colour of the Irk during the industrial revolution. It was described as “coal black” and full of dye effluent. It symbolizes Taint, Filth, and Spiritual Ruin.
+            </p>
+           </div>
+
+           <div class="border-l-4 border-neon-pink pl-3 py-1">
+            <h6 class="font-bold text-white text-sm mb-1">Color Symbolism (Gold Accessories)</h6>
+            <p class="text-zinc-400 leading-relaxed font-bold">
+             The gold accessories symbolize the immense Wealth and Profit generated by the mills along the Irk.
+            </p>
+           </div>
+
+           <div class="border-l-4 border-neon-pink pl-3 py-1">
+            <h6 class="font-bold text-white text-sm mb-1">Color Symbolism (Vibrant Blue Eyes)</h6>
+            <p class="text-zinc-400 leading-relaxed font-bold">
+             Represents the Imported Dyes (like indigo, or Prussian Blue) which were the source of the river’s poison. The beautiful colour is a dangerous, toxic elements in the content of the Irk.
+            </p>
+           </div>
+
+           <div class="border-l-4 border-neon-pink pl-3 py-1">
+            <h6 class="font-bold text-white text-sm mb-1">Symbolic Symbolism (The Silk/Fine Fabric)</h6>
+            <p class="text-zinc-400 leading-relaxed font-bold">
+             The core of the spirit's being. It represents the Global Trade and Luxury that Manchester's industry was built upon. Khaizur is literally the ghost of a destroyed commodity, bound to the place that ruined his value: the river.
+            </p>
+           </div>
+
+           <div class="border-l-4 border-neon-pink pl-3 py-1">
+            <h6 class="font-bold text-white text-sm mb-1">Symbolic Symbolism (Tangled, Dirty Hair)</h6>
+            <p class="text-zinc-400 leading-relaxed font-bold">
+             Symbolizes the Cotton and Wool Waste and debris that choked the river and clogged the mill races. It's the physical, fibrous filth that turned the clean river into a sluggish drain.
+            </p>
+           </div>
+
+           <div class="border-l-4 border-neon-pink pl-3 py-1">
+            <h6 class="font-bold text-white text-sm mb-1">Symbolic Symbolism (The Exaggerated Pose/Arrogance)</h6>
+            <p class="text-zinc-400 leading-relaxed font-bold">
+             Represents the Hubris and Greed of the mill owners and the industrial class who prioritized profit over everything, leading to the utter destruction of the natural environment and the suffering of the working class.
+            </p>
+           </div>
+          </div>
+         </div>
+        </div>
+       </div>
+
+       <div class="lg:col-span-5 space-y-4">
+        <div class="portfolio-card cursor-pointer border-4 border-black p-4 bg-black/85 backdrop-blur-sm rounded text-center relative overflow-hidden shadow-[8px_8px_0_#000] transform transition-all duration-300 hover:scale-105 hover:-translate-y-2 hover:shadow-[10px_10px_0_#000]"
+           data-title="River Irk Spirit - Khaizur character concept"
+           data-desc="In this section of the River Irk, the spirit named Khaizur is modeled as a 1860s Silk Trader who embodies the rich history and pollution of Manchester. The choosing of dark/black indigo fabrics represents the coal black tainted color of the River Irk during the industrial revolution. The gold accessories emphasize the immense wealth made by the mill owners, and his vibrant blue eyes represent the toxic imported chemical dyes that poisoned the waters.">
+         <div class="w-full bg-zinc-950 rounded relative overflow-hidden flex flex-col items-center justify-center border-2 border-white group">
+          <img 
+           src="RIRK.png" 
+           alt="River Irk Spirit - Khaizur character concept" 
+           class="w-full h-full object-contain bg-white transition-transform duration-500 group-hover:scale-105"
+           referrerpolicy="no-referrer"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent pointer-events-none"></div>
+          <div class="absolute top-3 left-3 bg-[#ffea00] text-black w-8 h-8 border-2 border-black flex items-center justify-center transform -rotate-12 select-none shadow-md font-bold">
+           ★
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+
+     <!-- SECTION 2: FMP -->
+     <div id="sec-fmp" class="space-y-6 tab-section hidden transition-opacity duration-300">
+      <div class="bg-black/85 border-4 border-black p-6 rounded shadow-[6px_6px_0_#000] flex justify-between items-end backdrop-blur-sm relative overflow-hidden">
+       <div>
+        <h3 class="heading-font text-4xl sm:text-5xl text-white tracking-widest">
+         FINAL MAJOR PROJECT <span class="text-neon-pink font-mono text-xl sm:text-2xl ml-2">(FMP)</span>
+        </h3>
+       </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+       <div class="lg:col-span-4">
+        <div class="dangan-panel p-6 sm:p-8 space-y-6">
+         <div>
+          <h4 class="heading-font text-2xl text-neon-pink mb-3 tracking-wide uppercase">
+           ABOUT MY FMP
+          </h4>
+          <p class="text-zinc-350 text-xs leading-relaxed font-bold mb-4">
+           My FMP was about Character Creation, where I made a character based in the anime Tokyo Revengers, he is a 17 year old private high school student, but also inside a gang. I created a character concept sheet of him in his school uniform, also create a gang uniform and an expression sheet also a image on where you would see him.
+          </p>
+         </div>
+        </div>
+       </div>
+
+       <div class="lg:col-span-8 space-y-4">
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pb-4">
+         <!-- Frame 1 -->
+         <div class="portfolio-card cursor-pointer border-4 border-black p-4 bg-black/85 backdrop-blur-sm rounded-lg shadow-[6px_6px_0_#000] transform transition-all duration-300 hover:scale-105 hover:-translate-y-2 hover:shadow-[10px_10px_0_#000] rotate-1"
+            data-title="School Uniform Concept"
+            data-desc="A character concept sheet of a 17-year-old private high school student based in the Tokyo Revengers anime.">
+          <div class="w-full bg-zinc-950 rounded relative overflow-hidden flex flex-col items-center justify-center border-2 border-white group">
+           <img 
+            src="FMP1.png" 
+            alt="School Uniform Concept" 
+            class="w-full h-full object-cover filter contrast-125 saturate-110 brightness-95 transition-transform duration-500 group-hover:scale-105"
+            referrerpolicy="no-referrer"
+           />
+           <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+           <div class="absolute top-2.5 left-2.5 bg-neon-pink text-white w-6 h-6 border-2 border-black flex items-center justify-center transform -rotate-12 select-none text-[10px] shadow-sm font-bold">★</div>
+          </div>
+          <div class="mt-3.5 text-left">
+           <h5 class="heading-font text-lg text-white font-bold tracking-wide">School Uniform Concept</h5>
+          </div>
+         </div>
+
+         <!-- Frame 2 -->
+         <div class="portfolio-card cursor-pointer border-4 border-black p-4 bg-black/85 backdrop-blur-sm rounded-lg shadow-[6px_6px_0_#000] transform transition-all duration-300 hover:scale-105 hover:-translate-y-2 hover:shadow-[10px_10px_0_#000] -rotate-2"
+            data-title="Gang Uniform Design"
+            data-desc="A gang uniform concept sheet tailored for his Tokyo Revengers gang membership.">
+          <div class="w-full bg-zinc-950 rounded relative overflow-hidden flex flex-col items-center justify-center border-2 border-white group">
+           <img 
+            src="FMP2.png" 
+            alt="Gang Uniform Design" 
+            class="w-full h-full object-cover filter contrast-125 saturate-110 brightness-95 transition-transform duration-500 group-hover:scale-105"
+            referrerpolicy="no-referrer"
+           />
+           <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+           <div class="absolute top-2.5 left-2.5 bg-neon-pink text-white w-6 h-6 border-2 border-black flex items-center justify-center transform -rotate-12 select-none text-[10px] shadow-sm font-bold">★</div>
+          </div>
+          <div class="mt-3.5 text-left">
+           <h5 class="heading-font text-lg text-white font-bold tracking-wide">Gang Uniform Design</h5>
+          </div>
+         </div>
+
+         <!-- Frame 3 -->
+         <div class="portfolio-card cursor-pointer border-4 border-black p-4 bg-black/85 backdrop-blur-sm rounded-lg shadow-[6px_6px_0_#000] transform transition-all duration-300 hover:scale-105 hover:-translate-y-2 hover:shadow-[10px_10px_0_#000] rotate-2"
+            data-title="Expression Sheet"
+            data-desc="A character expression sheet, showing this 17 year old with various emotions.">
+          <div class="w-full bg-zinc-950 rounded relative overflow-hidden flex flex-col items-center justify-center border-2 border-white group">
+           <img 
+            src="FMP3.png" 
+            alt="Expression Sheet" 
+            class="w-full h-full object-cover filter contrast-125 saturate-110 brightness-95 transition-transform duration-500 group-hover:scale-105"
+            referrerpolicy="no-referrer"
+           />
+           <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+           <div class="absolute top-2.5 left-2.5 bg-neon-pink text-white w-6 h-6 border-2 border-black flex items-center justify-center transform -rotate-12 select-none text-[10px] shadow-sm font-bold">★</div>
+          </div>
+          <div class="mt-3.5 text-left">
+           <h5 class="heading-font text-lg text-white font-bold tracking-wide">Expression Sheet</h5>
+          </div>
+         </div>
+
+         <!-- Frame 4 -->
+         <div class="portfolio-card cursor-pointer border-4 border-black p-4 bg-black/85 backdrop-blur-sm rounded-lg shadow-[6px_6px_0_#000] transform transition-all duration-300 hover:scale-105 hover:-translate-y-2 hover:shadow-[10px_10px_0_#000] -rotate-1"
+            data-title="Where you could see him."
+            data-desc="This is some what where you could see him other than, on the street, or even with his gang.">
+          <div class="w-full bg-zinc-950 rounded relative overflow-hidden flex flex-col items-center justify-center border-2 border-white group">
+           <img 
+            src="FMP4.png" 
+            alt="Where you could see him." 
+            class="w-full h-full object-cover filter contrast-125 saturate-110 brightness-95 transition-transform duration-500 group-hover:scale-105"
+            referrerpolicy="no-referrer"
+           />
+           <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+           <div class="absolute top-2.5 left-2.5 bg-neon-pink text-white w-6 h-6 border-2 border-black flex items-center justify-center transform -rotate-12 select-none text-[10px] shadow-sm font-bold">★</div>
+          </div>
+          <div class="mt-3.5 text-left">
+           <h5 class="heading-font text-lg text-white font-bold tracking-wide">Where you could see him.</h5>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+
+          <!-- SECTION L1: IT WEBSITE -->
+          <div id="sec-l1" class="space-y-6 tab-section hidden transition-opacity duration-300">
+            <div class="bg-black/85 border-4 border-black p-6 rounded shadow-[6px_6px_0_#000] flex justify-between items-end backdrop-blur-sm relative overflow-hidden">
+              <div>
+                <h3 class="heading-font text-4xl sm:text-5xl text-white tracking-widest">L1 IT WEBSITE</h3>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+              <div class="lg:col-span-4 select-none">
+                <div class="dangan-panel p-6 sm:p-8 space-y-6">
+                  <div>
+                    <h4 class="heading-font text-2xl text-[#39ff14] mb-3 tracking-wide">
+                      About me
+                    </h4>
+                    <p class="text-zinc-350 text-xs leading-relaxed font-bold mb-4">
+                      For L1 we had the task to create a website, so I chose to create a website for a cafe.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="lg:col-span-8 space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pb-4">
+                  <!-- Plate 1 -->
+                  <div class="portfolio-card cursor-pointer border-4 border-black p-4 bg-black/85 backdrop-blur-sm rounded-lg shadow-[6px_6px_0_#000] transform transition-all duration-300 hover:scale-105 hover:-translate-y-2 hover:shadow-[10px_10px_0_#000] rotate-2"
+                       data-is-cafe="true"
+                       data-title="Homepage"
+                       data-desc="This Level 1 IT website project that creates a cafe website called 'Simple Sips', a cozy cafe. Features a detailed brown header overlay, including a steaming white ceramic coffee cup logo, rounded pill buttons, and a dynamic home banner that automatically transitions between a warm atmospheric indoor rain view and the classic neon illuminated French cafe street exterior every few seconds.">
+                    <div class="h-52 w-full r-box rounded relative overflow-hidden flex flex-col border-2 border-white bg-[#1e0b00] select-none group">
+
+                      <!-- Background Area -->
+                      <div class="flex-grow w-full relative overflow-hidden">
+                        <!-- Image 1: Inside -->
+                        <img 
+                          src="cafe1.png" 
+                          alt="Outside Simple Sips" 
+                          class="card-cafe-slide absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ease-in-out opacity-100"
+                          referrerpolicy="no-referrer"
+                        />
+                        <!-- Image 2: Outside -->
+                        <img 
+                          src="Cafe2.png" 
+                          alt="Inside Simple Sips" 
+                          class="card-cafe-slide absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ease-in-out opacity-0"
+                          style="opacity: 0;"
+                          referrerpolicy="no-referrer"
+                        />
+                        
+                        <div class="absolute bottom-1.5 right-2 bg-[#ff5f00]/90 border border-black/30 px-1.5 py-0.5 rounded text-[7px] text-white font-mono uppercase tracking-widest scale-95 animate-pulse">
+                          LIVE
+                        </div>
+                      </div>
+
+                    </div>
+                    <div class="mt-3.5 text-left">
+                      <h5 class="heading-font text-lg text-white font-bold tracking-wide">Cafe Homepage</h5>
+                    </div>
+                  </div>
+
+                  <!-- Plate 2 -->
+                  <div class="portfolio-card cursor-pointer border-4 border-black p-4 bg-black/85 backdrop-blur-sm rounded-lg shadow-[6px_6px_0_#000] transform transition-all duration-300 hover:scale-105 hover:-translate-y-2 hover:shadow-[10px_10px_0_#000] -rotate-3"
+                       data-title="About Us Page"
+                       data-desc="This page is like a cozy intro to the cafe, the About Us page basically tells you that Simple Sips is all about warm vibes, good coffee, and building a friendly community around their brews.">
+                    <div class="h-full w-full bg-zinc-950 rounded relative overflow-hidden flex flex-col items-center justify-center border-2 border-white group">
+                      <img 
+                        src="AboutUs.png" 
+                        alt="AboutUs" 
+                        class="w-full h-full object-cover filter contrast-125 saturate-110 brightness-95 transition-transform duration-500 group-hover:scale-105"
+                        referrerpolicy="no-referrer"
+                      />
+                      <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+                    </div>
+                    <div class="mt-3.5 text-left">
+                      <h5 class="heading-font text-lg text-white font-bold tracking-wide">About Us Page</h5>
+                    </div>
+                  </div>
+
+                  <!-- Plate 3 -->
+                  <div class="portfolio-card cursor-pointer border-4 border-black p-4 bg-black/85 backdrop-blur-sm rounded-lg shadow-[6px_6px_0_#000] transform transition-all duration-300 hover:scale-105 hover:-translate-y-2 hover:shadow-[10px_10px_0_#000] rotate-1"
+                       data-title="Simple Sips Menu"
+                       data-desc="This page is split into Hot Drinks and Iced Drinks, showing options such as lattes, cappuccinos, mochas, and seasonal favorites like Pumpkin Spice Latte. Each drink has its own image and price, making it simple to browse. You could use this page to order online or in person, just click your drink, enter your table number, and have it brought to you while paying inside the cafe. I thought if this was real, it would be a smart, cosy setup that blends convenience with the cafe's friendly vibe.">
+                    <div class="h-52 w-full bg-zinc-950 rounded relative overflow-hidden flex flex-col items-center justify-center border-2 border-white group">
+                      <img 
+                        src="Menu.png" 
+                        alt="menu" 
+                        class="w-full h-full object-cover filter contrast-125 saturate-110 brightness-95 transition-transform duration-500 group-hover:scale-105"
+                        referrerpolicy="no-referrer"
+                      />
+                      <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+                    </div>
+                    <div class="mt-3.5 text-left">
+                      <h5 class="heading-font text-lg text-white font-bold tracking-wide">Menu Page</h5>
+                    </div>
+                  </div>
+
+                  <!-- Plate 4 -->
+                  <div class="portfolio-card cursor-pointer border-4 border-black p-4 bg-black/85 backdrop-blur-sm rounded-lg shadow-[6px_6px_0_#000] transform transition-all duration-300 hover:scale-105 hover:-translate-y-2 hover:shadow-[10px_10px_0_#000] -rotate-2"
+                       data-title="Simple Sips Contact Page"
+                       data-desc="The Contact Us page is designed for more than just messages, it’s where visitors can leave reviews, ask questions, or quickly find cafe details. It shows everything you’d need: opening times, business days, and contact info if you want to call or email. Essentially, it’s the go‑to spot for staying connected with Simple Sips, whether you’re sharing feedback or checking when to drop by.">
+                    <div class="h-52 w-full bg-zinc-950 rounded relative overflow-hidden flex flex-col items-center justify-center border-2 border-white group">
+                      <img 
+                        src="contactus.png" 
+                        alt="ContactUs" 
+                        class="w-full h-full object-cover filter contrast-125 saturate-110 brightness-95 transition-transform duration-500 group-hover:scale-105"
+                        referrerpolicy="no-referrer"
+                      />
+                      <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+                    </div>
+                    <div class="mt-3.5 text-left">
+                      <h5 class="heading-font text-lg text-white font-bold tracking-wide">Contact Us Page</h5>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+     <!-- SECTION 3: PERSONAL WORK -->
+     <div id="sec-non-college" class="space-y-6 tab-section hidden transition-opacity duration-300">
+      <div class="bg-black/85 border-4 border-black p-6 rounded shadow-[6px_6px_0_#000] flex justify-between items-end backdrop-blur-sm relative overflow-hidden">
+       <div>
+        <h3 class="heading-font text-4xl sm:text-5xl text-white tracking-widest">PERSONAL WORK</h3>
+       </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+       <div class="lg:col-span-4 select-none">
+        <div class="dangan-panel p-6 sm:p-8 space-y-6">
+         <div>
+          <h4 class="heading-font text-2xl text-neon-cyan mb-3 tracking-wide">
+           ABOUT THIS SECTION
+          </h4>
+          <p class="text-zinc-350 text-xs leading-relaxed font-bold mb-4">
+           In this section in my portfolio I will show some of my work and drawings I have done outside of college.
+          </p>
+         </div>
+        </div>
+       </div>
+
+       <div class="lg:col-span-8 space-y-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pb-4">
+         <!-- Plate 1 -->
+         <div class="portfolio-card cursor-pointer border-4 border-black p-4 bg-black/85 backdrop-blur-sm rounded-lg shadow-[6px_6px_0_#000] transform transition-all duration-300 hover:scale-105 hover:-translate-y-2 hover:shadow-[10px_10px_0_#000] rotate-2"
+            data-title="N/A"
+            data-desc="N/A">
+          <div class="w-full bg-zinc-950 rounded relative overflow-hidden flex flex-col items-center justify-center border-2 border-white group">
+           <img 
+            src="N/A" 
+            alt="N/A" 
+            class="w-full h-full object-cover filter contrast-125 saturate-110 brightness-95 transition-transform duration-500 group-hover:scale-105"
+            referrerpolicy="no-referrer"
+           />
+           <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+          </div>
+          <div class="mt-3.5 text-left">
+           <h5 class="heading-font text-lg text-white font-bold tracking-wide">N/A</h5>
+          </div>
+         </div>
+
+         <!-- Plate 2 -->
+         <div class="portfolio-card cursor-pointer border-4 border-black p-4 bg-black/85 backdrop-blur-sm rounded-lg shadow-[6px_6px_0_#000] transform transition-all duration-300 hover:scale-105 hover:-translate-y-2 hover:shadow-[10px_10px_0_#000] -rotate-3"
+            data-title="N/A"
+            data-desc="N/A">
+          <div class="w-full bg-zinc-950 rounded relative overflow-hidden flex flex-col items-center justify-center border-2 border-white group">
+           <img 
+            src="N/A" 
+            alt="N/A" 
+            class="w-full h-full object-cover filter contrast-125 saturate-110 brightness-95 transition-transform duration-500 group-hover:scale-105"
+            referrerpolicy="no-referrer"
+           />
+           <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+          </div>
+          <div class="mt-3.5 text-left">
+           <h5 class="heading-font text-lg text-white font-bold tracking-wide">N/A</h5>
+          </div>
+         </div>
+
+         <!-- Plate 3 -->
+         <div class="portfolio-card cursor-pointer border-4 border-black p-4 bg-black/85 backdrop-blur-sm rounded-lg shadow-[6px_6px_0_#000] transform transition-all duration-300 hover:scale-105 hover:-translate-y-2 hover:shadow-[10px_10px_0_#000] rotate-1"
+            data-title="N/A"
+            data-desc="N/A">
+          <div class="w-full bg-zinc-950 rounded relative overflow-hidden flex flex-col items-center justify-center border-2 border-white group">
+           <img 
+            src="N/A" 
+            alt="N/A" 
+            class="w-full h-full object-cover filter contrast-125 saturate-110 brightness-95 transition-transform duration-500 group-hover:scale-105"
+            referrerpolicy="no-referrer"
+           />
+           <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+          </div>
+          <div class="mt-3.5 text-left">
+           <h5 class="heading-font text-lg text-white font-bold tracking-wide">N/A</h5>
+          </div>
+         </div>
+
+         <!-- Plate 4 -->
+         <div class="portfolio-card cursor-pointer border-4 border-black p-4 bg-black/85 backdrop-blur-sm rounded-lg shadow-[6px_6px_0_#000] transform transition-all duration-300 hover:scale-105 hover:-translate-y-2 hover:shadow-[10px_10px_0_#000] -rotate-2"
+            data-title="N/A"
+            data-desc="N/A">
+          <div class="w-full bg-zinc-950 rounded relative overflow-hidden flex flex-col items-center justify-center border-2 border-white group">
+           <img 
+            src="N/A" 
+            alt="N/A" 
+            class="w-full h-full object-cover filter contrast-125 saturate-110 brightness-95 transition-transform duration-500 group-hover:scale-105"
+            referrerpolicy="no-referrer"
+           />
+           <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+          </div>
+          <div class="mt-3.5 text-left">
+           <h5 class="heading-font text-lg text-white font-bold tracking-wide">N/A</h5>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+
+    </div>
+
+   </main>
+
+   <!-- DECORATIVE PORT STATS & FOOTER -->
+   <footer class="mt-8 bg-black/60 py-6 border-t-4 border-black text-center backdrop-blur-sm relative">
+    <div class="max-w-7xl mx-auto px-6 text-zinc-500 font-mono text-[9px] tracking-widest uppercase flex flex-col sm:flex-row justify-center items-center gap-2">
+     <span>© 2026 CAYLEB'S PORTFOLIO</span>
+    </div>
+    <div class="absolute bottom-0 left-0 right-0 h-1.5 flex">
+     <div class="w-1/3 bg-neon-pink"></div>
+     <div class="w-1/3 bg-neon-cyan"></div>
+     <div class="w-1/3 bg-neon-yellow"></div>
+    </div>
+   </footer>
+
+  </div>
+
+  <!-- Beautiful Comic/Pop Art Detail Modal -->
+  <div id="detail-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/85 backdrop-blur-md opacity-0 pointer-events-none transition-all duration-300">
+   <div id="modal-container" class="bg-black/95 border-4 border-black w-full max-w-4xl rounded shadow-[12px_12px_0_#000] overflow-hidden transform scale-95 transition-transform duration-300 flex flex-col md:flex-row relative">
+    
+    <!-- Retro Close Button -->
+    <button id="modal-close" class="absolute top-4 right-4 bg-[#ff5f00] hover:bg-white text-white hover:text-black border-2 border-black font-black w-10 h-10 flex items-center justify-center transform hover:rotate-12 transition-all shadow-md z-10 text-xl font-mono">
+     ✕
+    </button>
+
+    <!-- Image Side -->
+    <div class="w-full md:w-1/2 bg-zinc-950 border-b-4 md:border-b-0 md:border-r-4 border-black flex items-center justify-center p-6 min-h-[250px] md:min-h-[450px]">
+     <img id="modal-img" src="" alt="" class="max-w-full max-h-[380px] object-contain rounded border-2 border-white shadow-md bg-white-or-black" />
+    </div>
+
+    <!-- Info / Details Side -->
+    <div class="w-full md:w-1/2 p-6 sm:p-8 flex flex-col justify-between space-y-6">
+     <div class="space-y-4">
+      <h4 id="modal-title" class="heading-font text-3xl sm:text-4xl text-white tracking-wide leading-tight uppercase border-b-2 border-dashed border-zinc-700 pb-2">
+       School Uniform Concept
+      </h4>
+      <div class="h-[200px] overflow-y-auto pr-2 custom-scrollbar">
+       <p id="modal-desc" class="text-zinc-350 text-xs sm:text-sm leading-relaxed font-bold">
+        Detailed description goes here...
+       </p>
+      </div>
+     </div>
+    </div>
+
+   </div>
+  </div>
+
+  <!-- Clean, Static Interactivity Toggles -->
+  <script>
+   document.addEventListener('DOMContentLoaded', () => {
+    const tabs = ['irk', 'fmp', 'l1', 'non-college'];
+    const body = document.body;
+    
+    const buttons = {
+     irk: document.getElementById('tab-irk'),
+     fmp: document.getElementById('tab-fmp'),
+     l1: document.getElementById('tab-l1'),
+     'non-college': document.getElementById('tab-non-college')
+    };
+    const sections = {
+     irk: document.getElementById('sec-irk'),
+     fmp: document.getElementById('sec-fmp'),
+     l1: document.getElementById('sec-l1'),
+     'non-college': document.getElementById('sec-non-college')
+    };
+
+    function setActiveTab(activeTabId) {
+     tabs.forEach(tabId => {
+      const btn = buttons[tabId];
+      const sec = sections[tabId];
+      if (!btn || !sec) return;
+      
+      if (tabId === activeTabId) {
+       btn.classList.add('active');
+       sec.classList.remove('hidden');
+       // Trigger slight opacity fade-in
+       sec.style.opacity = '0';
+       setTimeout(() => {
+        sec.style.opacity = '1';
+       }, 50);
+      } else {
+       btn.classList.remove('active');
+       sec.classList.add('hidden');
+      }
+     });
+
+     // Transition the checkered backgrounds depending on section color theme
+     body.classList.remove('checkered-red', 'checkered-blue', 'checkered-green', 'checkered-orange');
+     if (activeTabId === 'non-college') {
+      body.classList.add('checkered-blue');
+     } else if (activeTabId === 'l1') {
+      body.classList.add('checkered-green');
+     } else if (activeTabId === 'fmp') {
+      body.classList.add('checkered-orange');
+     } else {
+      body.classList.add('checkered-red');
+     }
+    }
+
+    Object.keys(buttons).forEach(tabId => {
+     const btn = buttons[tabId];
+     if (!btn) return;
+     btn.addEventListener('click', () => {
+      setActiveTab(tabId);
+     });
+    });
+
+    // Setup Portfolio Modal Opening/Closing
+    const modal = document.getElementById('detail-modal');
+    const modalContainer = document.getElementById('modal-container');
+    const modalImg = document.getElementById('modal-img');
+    const modalTitle = document.getElementById('modal-title');
+    const modalDesc = document.getElementById('modal-desc');
+    const modalClose = document.getElementById('modal-close');
+
+    document.querySelectorAll('.portfolio-card').forEach(card => {
+     card.addEventListener('click', () => {
+      const title = card.getAttribute('data-title') || 'Project Preview';
+      const desc = card.getAttribute('data-desc') || 'No description provided.';
+      const imgEl = card.querySelector('img');
+      const imgSrc = imgEl ? imgEl.getAttribute('src') : '';
+      const imgAlt = imgEl ? imgEl.getAttribute('alt') : 'Project Preview';
+
+      if (modalImg) {
+       modalImg.src = imgSrc;
+       modalImg.alt = imgAlt;
+       // If it's the River Irk spirit, keep background white; otherwise transparent or dark
+       if (imgSrc.includes('river_irk')) {
+        modalImg.classList.add('bg-white');
+       } else {
+        modalImg.classList.remove('bg-white');
+       }
+      }
+      if (modalTitle) modalTitle.textContent = title;
+      if (modalDesc) modalDesc.textContent = desc;
+
+      // Show modal with animation classes
+      if (modal && modalContainer) {
+       modal.classList.remove('opacity-0', 'pointer-events-none');
+       modal.classList.add('opacity-100');
+       modalContainer.classList.remove('scale-95');
+       modalContainer.classList.add('scale-100');
+      }
+     });
+    });
+
+    function closeModal() {
+     if (modal && modalContainer) {
+      modal.classList.add('opacity-0', 'pointer-events-none');
+      modal.classList.remove('opacity-100');
+      modalContainer.classList.add('scale-95');
+      modalContainer.classList.remove('scale-100');
+     }
+    }
+
+    if (modalClose) {
+     modalClose.addEventListener('click', closeModal);
+    }
+    if (modal) {
+     modal.addEventListener('click', (e) => {
+      if (e.target === modal) {
+       closeModal();
+      }
+     });
+    }
+    document.addEventListener('keydown', (e) => {
+     if (e.key === 'Escape') {
+      closeModal();
+     }
+    });
+
+    // Set default view to River Irk as design baseline
+    setActiveTab('irk');
+   });
+  </script>
+ </body>
+</html>
